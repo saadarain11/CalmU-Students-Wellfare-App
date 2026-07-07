@@ -1,3 +1,60 @@
 <resources>
     <string name="app_name">assigment_app</string>
+
+    <!-- Shared strings used on more than one Profile section screen -->
+    <string name="action_see_achievements">See achievements</string>
+    <string name="action_browse_challenges">Browse challenges</string>
+    <string name="action_see_all">See all</string>
+    <string name="toast_coming_soon_format">%1$s — coming soon</string>
+
+    <!-- Profile screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_user_initials">JU</string>
+    <string name="profile_user_name">Juri</string>
+    <string name="profile_level_label">Level 1 • Calm Beginner</string>
+    <string name="profile_xp_earned">0 XP earned</string>
+    <string name="profile_xp_to_next_level">100 XP to level 2</string>
+    <string name="profile_streak_ready">🔥 Streak ready</string>
+    <string name="profile_badge_basic">CalmU Basic</string>
+    <string name="profile_achievements_heading">Achievements</string>
+    <string name="profile_achievement_empty_title">No achievements unlocked yet</string>
+    <string name="profile_achievement_empty_body">Explore your achievement vault to discover what you can unlock next.</string>
+    <string name="profile_challenges_heading">Active Challenges</string>
+    <string name="profile_challenge_empty_title">Start a challenge to see your progress here.</string>
+    <string name="profile_challenge_empty_body">Pick a meditation, journaling, or activity challenge to get moving.</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_wellness">Wellness</string>
+    <string name="nav_patterns">Patterns</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Achievements screen -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_empty_title">No achievements yet</string>
+    <string name="achievements_empty_body">Complete challenges and CalmU wellness activities to unlock your first achievement.</string>
+
+    <!-- Challenges screen -->
+    <string name="challenges_title">Challenges</string>
+    <string name="challenges_empty_title">No challenges yet</string>
+    <string name="challenges_empty_body">Start a challenge to see your progress here. Meditation, journaling, mindful breaks — your pick.</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_header_title">Make CalmU yours</string>
+    <string name="settings_header_body">Adjust app behavior, privacy, and support preferences.</string>
+    <string name="settings_section_account">Account</string>
+    <string name="settings_account_type_label">Account Type</string>
+    <string name="settings_account_type_value">Free Account</string>
+    <string name="settings_section_app">App Settings</string>
+    <string name="settings_item_theme">Theme</string>
+    <string name="settings_item_language">Language</string>
+    <string name="settings_item_notifications">Notifications</string>
+    <string name="settings_item_privacy">Privacy</string>
+    <string name="settings_section_account_settings">Account Settings</string>
+    <string name="settings_item_account_email_label">Account email</string>
+    <string name="settings_item_account_email_value">juri@student.com</string>
+    <string name="settings_section_help">Help &amp; Support</string>
+    <string name="settings_item_help_support">Help &amp; Support</string>
+    <string name="settings_item_about">About CalmU</string>
+    <string name="settings_item_sign_out">Sign Out</string>
+    <string name="settings_toast_sign_out">Signed out (prototype only)</string>
 </resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple filled circle used as a placeholder for the CalmU center icon
+     in the bottom navigation bar. This is just static decoration for now. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/calmu_primary" />
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Solid teal pill, used for the "CalmU Basic" badge on the light
+     Settings screen (where the translucent version would not show up). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="999dp" />
+    <solid android:color="@color/calmu_primary" />
+</shape>
