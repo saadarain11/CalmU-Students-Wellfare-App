@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Login screen (CalmU) -->
+    <color name="calmu_background">#F2F7F7</color>
+    <color name="calmu_primary">#0F6E6E</color>
+    <color name="calmu_primary_dark">#0B4F4F</color>
+    <color name="calmu_text_primary">#123333</color>
+    <color name="calmu_text_secondary">#5B7575</color>
 </resources>
