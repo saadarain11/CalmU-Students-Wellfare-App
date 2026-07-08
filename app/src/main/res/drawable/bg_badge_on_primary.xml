@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semi-transparent white pill, used for the "CalmU Basic" badge on top
+     of the teal profile card. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="999dp" />
+    <solid android:color="@color/calmu_badge_on_primary" />
+</shape>

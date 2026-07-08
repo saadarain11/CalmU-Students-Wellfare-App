@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light circle background used behind small icon buttons (like the back
+     arrow) so they are easier to see and easier to tap. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/calmu_surface" />
+</shape>
