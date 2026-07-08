@@ -15,4 +15,10 @@
     <color name="calmu_divider">#D9E6E6</color>
     <color name="calmu_badge_on_primary">#33FFFFFF</color>
     <color name="calmu_danger">#C0392B</color>
+    <color name="calmu_chat_background">#5E7E78</color>
+    <color name="calmu_chat_input">#FFFFFFFF</color>
+    <color name="calmu_chat_outgoing">#0B8891</color>
+    <color name="calmu_nav_inactive">#6D8180</color>
+    <color name="calmu_send_button">#148D8E</color>
+    <color name="patterns_tab_bg">#DDE7E8</color>
 </resources>

@@ -26,6 +26,20 @@
     <string name="nav_wellness">Wellness</string>
     <string name="nav_patterns">Patterns</string>
     <string name="nav_profile">Profile</string>
+    <string name="chat_label">AURA</string>
+    <string name="chat_title">Soft Guide</string>
+    <string name="chat_subtitle">Here to listen without judgment.</string>
+    <string name="chat_disclaimer">Disclaimer: CalmU is not a substitute for professional therapy.</string>
+    <string name="chat_initial_message">Hello Saimon, I\'m Aura — really glad you\'re here. I\'m not just a chatbot; I\'m here to support you, learn what shapes your days, and help you build quiet momentum over time.</string>
+    <string name="chat_initial_question">What\'s been sitting with you lately?</string>
+    <string name="chat_sample_user">I am not feeling well</string>
+    <string name="chat_sample_reply">That landed quietly — \"not feeling well\" can mean so many different things, and sometimes it\'s hard to even name what\'s off.</string>
+    <string name="chat_sample_followup">What brought you to reach out today?</string>
+    <string name="chat_input_hint">Talk to me.</string>
+    <string name="chat_send">Send</string>
+    <string name="patterns_subtitle">Swipe between Core Patterns and Pro Insights.</string>
+    <string name="patterns_core">Core Patterns</string>
+    <string name="patterns_pro">Pro Insights</string>
 
     <!-- Achievements screen -->
     <string name="achievements_title">Achievements</string>
@@ -70,6 +84,7 @@
     <string name="login_error_email_required">Email is required</string>
     <string name="login_error_email_invalid">Enter a valid email address</string>
     <string name="login_error_password_required">Password is required</string>
+    <string name="login_error_invalid_credentials">Email or password is incorrect</string>
     <string name="login_success_message">Login successful</string>
     <string name="login_forgot_password_action">Forgot password?</string>
 
@@ -84,6 +99,9 @@
     <string name="signup_error_name_required">Full name is required</string>
     <string name="signup_error_confirm_password_required">Please confirm your password</string>
     <string name="signup_error_password_mismatch">Passwords do not match</string>
+    <string name="signup_error_password_short">Password must be at least 6 characters</string>
+    <string name="signup_error_email_exists">An account with this email already exists</string>
+    <string name="signup_error_create_failed">Could not create account. Please try again.</string>
     <string name="signup_success_message">Account created successfully</string>
 
     <!-- Forgot password screen -->
