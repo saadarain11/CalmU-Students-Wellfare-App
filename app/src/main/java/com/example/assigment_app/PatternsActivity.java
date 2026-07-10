@@ -21,6 +21,9 @@ public class PatternsActivity extends AppCompatActivity {
         openPatternOnClick(R.id.card_consistency, "consistency");
         openPatternOnClick(R.id.card_goal, "goal");
 
+        findViewById(R.id.nav_today).setOnClickListener(v ->
+                startActivity(new Intent(PatternsActivity.this, TodayActivity.class)));
+        showComingSoonOnClick(R.id.nav_wellness, getString(R.string.nav_wellness));
         showComingSoonOnClick(R.id.nav_today, getString(R.string.nav_today));
         findViewById(R.id.nav_wellness).setOnClickListener(v ->
                 startActivity(new Intent(PatternsActivity.this, WellnessActivity.class)));

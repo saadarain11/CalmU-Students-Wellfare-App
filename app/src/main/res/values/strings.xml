@@ -170,4 +170,81 @@
     <string name="forgot_password_button_text">Reset password</string>
     <string name="forgot_password_back_to_login_action">Back to login</string>
     <string name="forgot_password_success_message">Password reset link sent</string>
+
+    <!-- Today screen -->
+    <string name="today_app_name">CalmU</string>
+    <string name="today_greeting">Hey Juri!</string>
+    <string name="today_mood_title">Mood</string>
+    <string name="today_mood_status">You haven\'t checked in today</string>
+    <string name="today_mood_action">Check in →</string>
+    <string name="today_sleep_title">Sleep</string>
+    <string name="today_sleep_status">No data</string>
+    <string name="today_sleep_action">Enable sleep access →</string>
+    <string name="today_focus_heading">Today Focus</string>
+    <string name="today_focus_progress_format">%1$d of %2$d completed</string>
+    <string name="today_focus_start">Start now</string>
+    <string name="today_focus_skip">Skip</string>
+    <string name="today_sequence_heading">Sequence</string>
+    <string name="today_sequence_next_label">Next</string>
+    <string name="today_status_skipped">Skipped</string>
+    <string name="today_status_completed">Completed</string>
+    <string name="today_all_set_message">All set for now. Great consistency today.</string>
+    <string name="today_mood_status_logged_format">Feeling %1$s today</string>
+    <string name="today_sleep_status_hours_format">%1$d hrs sleep</string>
+    <string name="today_sleep_status_hours_minutes_format">%1$d hr %2$d min sleep</string>
+
+    <!-- Sleep logging dialog, opened from the Sleep card on Today -->
+    <string name="sleep_dialog_title">Log last night sleep</string>
+    <string name="sleep_dialog_subtitle">Pick bedtime and wake time. We\'ll work out how long you slept.</string>
+    <string name="sleep_dialog_bedtime_label">Bedtime</string>
+    <string name="sleep_dialog_wake_time_label">Wake time</string>
+    <string name="sleep_dialog_save">Save sleep</string>
+    <string name="sleep_dialog_cancel">Cancel</string>
+
+    <!-- Breathing Exercise screen, opened from the "Morning Reset
+         Breathing" focus task -->
+    <string name="breathing_title">Breathing Exercise</string>
+    <string name="breathing_subtitle">Box Breathing</string>
+    <string name="breathing_session_progress_label">Session Progress</string>
+    <string name="breathing_session_duration_label">Session Duration</string>
+    <string name="breathing_hint">A simple pattern: inhale, hold, and exhale - repeated for your chosen session length.</string>
+    <string name="breathing_phase_inhale">Inhale</string>
+    <string name="breathing_phase_hold">Hold</string>
+    <string name="breathing_phase_exhale">Exhale</string>
+    <string name="breathing_start">Start</string>
+    <string name="breathing_stop">Stop</string>
+    <string name="breathing_chip_1min">1 min</string>
+    <string name="breathing_chip_2min">2 min</string>
+    <string name="breathing_chip_3min">3 min</string>
+    <string name="breathing_chip_5min">5 min</string>
+
+    <!-- Mood Tracker screen -->
+    <string name="mood_tracker_title">Mood Tracker</string>
+    <string name="mood_tracker_question">How are you feeling?</string>
+    <string name="mood_name_vibrant">Vibrant</string>
+    <string name="mood_name_settled">Settled</string>
+    <string name="mood_name_agitated">Agitated</string>
+    <string name="mood_name_drained">Drained</string>
+    <string name="mood_label_vibrant">Up+</string>
+    <string name="mood_label_settled">Down+</string>
+    <string name="mood_label_agitated">Up-</string>
+    <string name="mood_label_drained">Down-</string>
+    <string name="mood_desc_vibrant">This includes feelings like Excited &amp; Happy</string>
+    <string name="mood_desc_settled">This includes feelings like Relaxed &amp; Grateful</string>
+    <string name="mood_desc_agitated">This includes feelings like Stressed &amp; Anxious</string>
+    <string name="mood_desc_drained">This includes feelings like Tired &amp; Sad</string>
+    <string name="mood_sample_emoji">😍</string>
+    <string name="mood_sample_label">Excited</string>
+
+    <!-- Mood Detail screen (full-screen "choose an emotion" popup) -->
+    <string name="mood_detail_subtitle">Choose the emotion that fits best</string>
+    <string name="mood_detail_title_vibrant">Feeling Vibrant?</string>
+    <string name="mood_detail_title_settled">Feeling Settled?</string>
+    <string name="mood_detail_title_agitated">Feeling Agitated?</string>
+    <string name="mood_detail_title_drained">Feeling Drained?</string>
+    <string name="mood_detail_all_feelings_format">All %1$s Feelings</string>
+    <string name="mood_note_hint">Add a note (optional)</string>
+    <string name="mood_log_button_default">Choose a feeling</string>
+    <string name="mood_log_button_active">Log it</string>
+    <string name="mood_log_success_message">Success — Mood logged!</string>
 </resources>

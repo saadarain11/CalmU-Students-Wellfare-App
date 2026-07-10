@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same translucent card as bg_emotion_card.xml, but with a white border
+     added so the user can see which emotion they picked. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="14dp" />
+    <solid android:color="@color/calmu_badge_on_primary" />
+    <stroke
+        android:width="2dp"
+        android:color="@color/white" />
+</shape>

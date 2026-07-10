@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small circle used next to each Sequence row to show its status.
+     TodayActivity.java tints this a different color at runtime (orange
+     for skipped, green for completed, gray for next), so the fill color
+     here is just a placeholder. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/calmu_text_secondary" />
+</shape>
