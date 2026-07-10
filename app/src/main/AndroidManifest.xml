@@ -72,6 +72,29 @@
             android:name=".ForgotPasswordActivity"
             android:exported="false" />
 
+        <!-- Today screen + Mood Tracker flow. TodayActivity is exported so
+             it can be launched directly from Android Studio for testing;
+             it has no intent-filter, so it is not the app's launcher.
+             MoodTrackerActivity and MoodDetailActivity are only reached by
+             navigating from Today, so they stay exported=false. -->
+        <activity
+            android:name=".TodayActivity"
+            android:exported="true" />
+
+        <activity
+            android:name=".MoodTrackerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MoodDetailActivity"
+            android:exported="false" />
+
+        <!-- Breathing Exercise screen, only reached from Today's
+             "Morning Reset Breathing" task, so it stays exported=false. -->
+        <activity
+            android:name=".BreathingExerciseActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

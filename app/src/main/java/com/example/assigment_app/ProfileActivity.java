@@ -42,7 +42,10 @@ public class ProfileActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        showComingSoonOnClick(R.id.nav_today, getString(R.string.nav_today));
+        findViewById(R.id.nav_today).setOnClickListener(v -> {
+            Intent intent = new Intent(ProfileActivity.this, TodayActivity.class);
+            startActivity(intent);
+        });
         showComingSoonOnClick(R.id.nav_wellness, getString(R.string.nav_wellness));
         findViewById(R.id.nav_center).setOnClickListener(v -> {
             Intent intent = new Intent(ProfileActivity.this, ChatActivity.class);

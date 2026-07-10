@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translucent white box for the optional note field on
+     MoodDetailActivity, so it stays readable on top of the colored
+     background. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="14dp" />
+    <solid android:color="#40FFFFFF" />
+</shape>

@@ -21,4 +21,11 @@
     <color name="calmu_nav_inactive">#6D8180</color>
     <color name="calmu_send_button">#148D8E</color>
     <color name="patterns_tab_bg">#DDE7E8</color>
+
+    <!-- Mood Tracker category colors, used for both the Mood Tracker
+         cards and the matching MoodDetailActivity background. -->
+    <color name="calmu_mood_vibrant">#4F9E71</color>
+    <color name="calmu_mood_settled">#7FB894</color>
+    <color name="calmu_mood_agitated">#E2A34D</color>
+    <color name="calmu_mood_drained">#6E8290</color>
 </resources>

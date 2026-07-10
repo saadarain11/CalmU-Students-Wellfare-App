@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Content shown inside the "Log last night sleep" AlertDialog, opened
+     from the Sleep card on TodayActivity. Uses two plain TimePickers
+     (spinner style) instead of a custom wheel picker, to keep things
+     simple. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sleep_dialog_title"
+        android:textColor="@color/calmu_text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/sleep_dialog_subtitle"
+        android:textColor="@color/calmu_text_secondary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/sleep_dialog_bedtime_label"
+        android:textColor="@color/calmu_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TimePicker
+        android:id="@+id/picker_bedtime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:timePickerMode="spinner" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/sleep_dialog_wake_time_label"
+        android:textColor="@color/calmu_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TimePicker
+        android:id="@+id/picker_wake_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:timePickerMode="spinner" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_save_sleep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/calmu_primary"
+        android:text="@string/sleep_dialog_save"
+        app:cornerRadius="24dp" />
+
+    <TextView
+        android:id="@+id/button_cancel_sleep"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="@string/sleep_dialog_cancel"
+        android:textColor="@color/calmu_text_secondary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
