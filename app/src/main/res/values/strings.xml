@@ -41,6 +41,66 @@
     <string name="patterns_core">Core Patterns</string>
     <string name="patterns_pro">Pro Insights</string>
 
+    <!-- Wellness Hub screen -->
+    <string name="wellness_hub_title">Wellness Hub</string>
+    <string name="wellness_hub_subtitle">Choose from our collection of wellness tools to improve your mental health</string>
+    <string name="wellness_card_breathing">Breathing</string>
+    <string name="wellness_card_journal">Journal</string>
+    <string name="wellness_card_meditation">Meditation</string>
+
+    <!-- Breathing exercise screens -->
+    <string name="breathing_exercise_title">Breathing Exercise</string>
+    <string name="breathing_techniques_subtitle">Select a breathing technique to begin</string>
+    <string name="breathing_session_duration_label">Session Duration</string>
+    <string name="breathing_start_exercise">Start Exercise</string>
+    <string name="breathing_stop_exercise">Stop</string>
+    <string name="breathing_session_complete">Nice work! Session complete.</string>
+    <string name="breathing_inhale_label">Inhale</string>
+    <string name="breathing_tip_dont_show_again">Don\'t show again</string>
+    <string name="breathing_tip_got_it">Got it</string>
+
+    <!-- Journal screens -->
+    <string name="journal_hub_subtitle">Express your thoughts and feelings</string>
+    <string name="journal_entries_left_suffix">left</string>
+    <string name="journal_total_entries_label">Total entries</string>
+    <string name="journal_average_mood_label">Average mood</string>
+    <string name="journal_start_button">Start Journaling</string>
+    <string name="journal_upgrade_title">Unlimited entries &amp; mood analytics</string>
+    <string name="journal_upgrade_subtitle">Deeper insights await</string>
+    <string name="journal_upgrade_button">Upgrade</string>
+    <string name="journal_history_heading">Your Journal History</string>
+    <string name="journal_history_empty_title">No journal entries yet</string>
+    <string name="journal_history_empty_body">Start journaling to see your history here.</string>
+    <string name="journal_limit_reached_message">You\'ve used all 5 free entries for now.</string>
+    <string name="journal_entry_title">Journal Entry</string>
+    <string name="journal_entry_subtitle">Express yourself freely</string>
+    <string name="journal_entry_tip">Write freely — there\'s no right or wrong way to journal.</string>
+    <string name="journal_entry_shuffles_remaining_format">🔀 %1$d shuffles remaining</string>
+    <string name="journal_entry_feeling_label">How are you feeling?</string>
+    <string name="journal_entry_placeholder">Start writing your thoughts…</string>
+    <string name="journal_entry_word_count_format">%1$d words</string>
+    <string name="journal_entry_save_button">Save Entry</string>
+    <string name="journal_entry_save_success">Entry saved!</string>
+    <string name="journal_prompt_1">What is one small thing you did recently that you\'re proud of, and how can you carry that same energy into the days ahead, %1$s?</string>
+    <string name="journal_prompt_2">What\'s been taking up the most space in your mind lately, %1$s, and does it deserve that much room?</string>
+    <string name="journal_prompt_3">Think of a moment today that felt easy, %1$s. What made it feel that way?</string>
+    <string name="journal_prompt_4">If today had a color, %1$s, what would it be — and why does that feel right?</string>
+    <string name="journal_prompt_5">What\'s something you\'re looking forward to, even a little, %1$s?</string>
+
+    <!-- Meditation screen -->
+    <string name="meditation_greeting_morning">Good morning. Take a moment to breathe.</string>
+    <string name="meditation_greeting_afternoon">Good afternoon. Take a moment to breathe.</string>
+    <string name="meditation_greeting_evening">Good evening. Take a moment to breathe.</string>
+    <string name="meditation_todays_pick_label">Today\'s Pick</string>
+    <string name="meditation_library_tab">Library</string>
+    <string name="meditation_favorites_tab">Favorites</string>
+    <string name="meditation_favorites_empty_title">No favorites yet</string>
+    <string name="meditation_favorites_empty_body">Tap the heart on any meditation to save it here.</string>
+    <string name="meditation_idle_duration_format">⏱ %1$d min</string>
+    <string name="meditation_category_sleep">Sleep</string>
+    <string name="meditation_category_anxiety">Anxiety</string>
+    <string name="meditation_category_relax">Relax</string>
+
     <!-- Achievements screen -->
     <string name="achievements_title">Achievements</string>
     <string name="achievements_empty_title">No achievements yet</string>

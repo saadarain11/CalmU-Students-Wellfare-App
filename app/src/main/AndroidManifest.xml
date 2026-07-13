@@ -31,6 +31,30 @@
             android:exported="false" />
 
         <activity
+            android:name=".WellnessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BreathingTechniquesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BreathingSessionActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".JournalActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".JournalEntryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MeditationActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".PatternDetailActivity"
             android:exported="false" />
 

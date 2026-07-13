@@ -74,7 +74,8 @@ public class ChatActivity extends AppCompatActivity {
                 startActivity(new Intent(ChatActivity.this, SettingsActivity.class)));
 
         showComingSoonOnClick(R.id.nav_today, getString(R.string.nav_today));
-        showComingSoonOnClick(R.id.nav_wellness, getString(R.string.nav_wellness));
+        findViewById(R.id.nav_wellness).setOnClickListener(v ->
+                startActivity(new Intent(ChatActivity.this, WellnessActivity.class)));
         findViewById(R.id.nav_patterns).setOnClickListener(v ->
                 startActivity(new Intent(ChatActivity.this, PatternsActivity.class)));
         findViewById(R.id.nav_center).setOnClickListener(v -> scrollToBottom());
