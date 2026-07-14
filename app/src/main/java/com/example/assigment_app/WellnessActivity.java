@@ -20,8 +20,8 @@ public class WellnessActivity extends AppCompatActivity {
         findViewById(R.id.card_meditation).setOnClickListener(v ->
                 startActivity(new Intent(WellnessActivity.this, MeditationActivity.class)));
 
-        showComingSoonOnClick(R.id.nav_today, getString(R.string.nav_today));
-        findViewById(R.id.nav_wellness).setOnClickListener(v -> {
+        findViewById(R.id.nav_today).setOnClickListener(v ->
+                startActivity(new Intent(WellnessActivity.this, TodayActivity.class)));        findViewById(R.id.nav_wellness).setOnClickListener(v -> {
             // Already on Wellness.
         });
         findViewById(R.id.nav_center).setOnClickListener(v ->

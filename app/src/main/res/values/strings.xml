@@ -206,7 +206,6 @@
     <string name="breathing_title">Breathing Exercise</string>
     <string name="breathing_subtitle">Box Breathing</string>
     <string name="breathing_session_progress_label">Session Progress</string>
-    <string name="breathing_session_duration_label">Session Duration</string>
     <string name="breathing_hint">A simple pattern: inhale, hold, and exhale - repeated for your chosen session length.</string>
     <string name="breathing_phase_inhale">Inhale</string>
     <string name="breathing_phase_hold">Hold</string>
@@ -247,4 +246,8 @@
     <string name="mood_log_button_default">Choose a feeling</string>
     <string name="mood_log_button_active">Log it</string>
     <string name="mood_log_success_message">Success — Mood logged!</string>
+
+
+
+
 </resources>

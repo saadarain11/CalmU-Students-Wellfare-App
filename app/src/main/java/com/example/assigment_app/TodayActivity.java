@@ -117,7 +117,8 @@ public class TodayActivity extends AppCompatActivity {
             // Already on Today.
         });
         findViewById(R.id.nav_wellness).setOnClickListener(v ->
-                showComingSoonOnClick(getString(R.string.nav_wellness)));
+
+                        startActivity(new Intent(TodayActivity.this, WellnessActivity.class)));
         findViewById(R.id.nav_center).setOnClickListener(v ->
                 startActivity(new Intent(TodayActivity.this, ChatActivity.class)));
         findViewById(R.id.nav_patterns).setOnClickListener(v ->
